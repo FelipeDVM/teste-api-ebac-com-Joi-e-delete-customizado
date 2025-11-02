@@ -1,3 +1,4 @@
+
 const Joi = require ('joi')
 
 const produtosSchema = Joi.object({
@@ -11,3 +12,4 @@ const produtosSchema = Joi.object({
     })
 })
 export default produtosSchema;
+
